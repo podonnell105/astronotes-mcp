@@ -9,5 +9,5 @@
   "homepage": "https://docs.astronotes.ai",
   "repository": "https://github.com/podonnell105/astronotes-mcp",
   "keywords": ["notes", "knowledge", "mcp", "wiki"],
-  "logo": "assets/logo.svg"
+  "logo": "https://astronotes.ai/logo.svg"
 }

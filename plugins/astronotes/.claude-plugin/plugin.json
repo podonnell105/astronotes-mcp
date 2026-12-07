@@ -10,5 +10,6 @@
   },
   "homepage": "https://docs.astronotes.ai",
   "repository": "https://github.com/podonnell105/astronotes-mcp",
-  "privacyPolicyUrl": "https://astronotes.ai/privacy"
+  "privacyPolicyUrl": "https://astronotes.ai/privacy",
+  "icon": "https://astronotes.ai/logo.svg"
 }
