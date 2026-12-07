@@ -1,0 +1,17 @@
+{
+  "name": "astronotes",
+  "owner": {
+    "name": "Astronotes",
+    "email": "support@astronotes.ai"
+  },
+  "metadata": {
+    "description": "Astronotes plugin for Cursor and Grok Bot."
+  },
+  "plugins": [
+    {
+      "name": "astronotes",
+      "source": "plugins/astronotes",
+      "description": "Shared vault for people and agents, with the Astronotes MCP server and skills."
+    }
+  ]
+}

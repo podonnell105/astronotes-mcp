@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "astronotes": {
+      "type": "http",
+      "url": "https://astronotes.ai/mcp"
+    }
+  }
+}
