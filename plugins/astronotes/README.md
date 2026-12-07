@@ -101,7 +101,9 @@ plugins/astronotes/
   mcp.json                      Cursor MCP server
   skills/                       shared skills
   docs/chatgpt.md               ChatGPT setup
-  assets/logo.svg
+  assets/logo.svg               local copy of the mark
 ```
+
+The Cursor manifest `logo` and the Claude manifest `icon` are `https://astronotes.ai/logo.svg`.
 
 The marketplace files for a git checkout of this repository are `.claude-plugin/marketplace.json` and `.cursor-plugin/marketplace.json` at the repository root. They point at `plugins/astronotes`.
