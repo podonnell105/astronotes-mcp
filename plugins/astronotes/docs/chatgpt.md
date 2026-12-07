@@ -33,7 +33,7 @@ A custom connector is enough for one workspace. A public listing in the ChatGPT 
 1. Verify the publisher identity in the OpenAI Platform Dashboard (individual or business, matching the name you will publish).
 2. Open the plugin submission portal. You need permission to create and submit apps.
 3. Enter the MCP URL `https://astronotes.ai/mcp`, choose OAuth, and run **Scan Tools**.
-4. Fill the listing: name, logo [https://astronotes.ai/logo.svg](https://astronotes.ai/logo.svg), description, website [https://astronotes.ai](https://astronotes.ai), support [https://astronotes.ai/support](https://astronotes.ai/support) (`patrick@astronotes.ai`), privacy [https://astronotes.ai/privacy](https://astronotes.ai/privacy), and terms [https://astronotes.ai/terms](https://astronotes.ai/terms).
+4. Fill the listing: name, logo [https://astronotes.ai/logo.svg](https://astronotes.ai/logo.svg), description, website [https://astronotes.ai](https://astronotes.ai), support [https://astronotes.ai/support](https://astronotes.ai/support) (`support@astronotes.ai`), privacy [https://astronotes.ai/privacy](https://astronotes.ai/privacy), and terms [https://astronotes.ai/terms](https://astronotes.ai/terms).
 5. Add test prompts and a reviewer account that can sign in without a second factor. Complete domain verification when the portal asks for `https://astronotes.ai/.well-known/openai-apps-challenge`.
 6. Submit for review, then publish only after approval.
 
