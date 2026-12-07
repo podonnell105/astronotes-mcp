@@ -1,10 +1,11 @@
 {
   "name": "astronotes",
   "description": "Shared markdown vaults for people and agents. Search, read, and update project notes through the Astronotes MCP server.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "license": "All rights reserved",
   "author": {
     "name": "Astronotes",
-    "email": "support@astronotes.ai"
+    "email": "patrick@astronotes.ai"
   },
   "homepage": "https://docs.astronotes.ai",
   "repository": "https://github.com/podonnell105/astronotes-mcp",

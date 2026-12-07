@@ -18,7 +18,9 @@ An unauthenticated call returns `401` with `WWW-Authenticate: Bearer resource_me
 
 Existing connections may still use `https://api.astronotes.ai/mcp`. New installs use `https://astronotes.ai/mcp`.
 
-Public guide: [https://docs.astronotes.ai](https://docs.astronotes.ai). MCP reference: [https://astronotes.ai/docs/mcp](https://astronotes.ai/docs/mcp). Privacy: [https://astronotes.ai/privacy](https://astronotes.ai/privacy).
+Public guide: [https://docs.astronotes.ai](https://docs.astronotes.ai). MCP reference: [https://astronotes.ai/docs/mcp](https://astronotes.ai/docs/mcp). Privacy: [https://astronotes.ai/privacy](https://astronotes.ai/privacy). Support: [https://astronotes.ai/support](https://astronotes.ai/support) (patrick@astronotes.ai). Logo: [https://astronotes.ai/logo.svg](https://astronotes.ai/logo.svg).
+
+The connected service is free. This plugin does not ask for a card.
 
 ## Skills
 
