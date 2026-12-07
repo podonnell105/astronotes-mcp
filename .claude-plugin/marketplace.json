@@ -1,0 +1,14 @@
+{
+  "name": "astronotes",
+  "description": "Astronotes plugin for Claude Code.",
+  "owner": {
+    "name": "Astronotes"
+  },
+  "plugins": [
+    {
+      "name": "astronotes",
+      "source": "./plugins/astronotes",
+      "description": "Shared vault for people and agents, with the Astronotes MCP server and skills."
+    }
+  ]
+}
